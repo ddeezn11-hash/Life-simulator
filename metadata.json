@@ -1,0 +1,5 @@
+{
+  "name": "Gemini TileQuest: 2D Engine Starter",
+  "description": "A high-performance 2D grid-based game engine starter featuring a controllable player, custom tile sets, and AI-powered level generation using Gemini.",
+  "requestFramePermissions": []
+}
